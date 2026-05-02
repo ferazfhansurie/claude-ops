@@ -1,0 +1,55 @@
+{
+  "name": "claude-ops",
+  "version": "1.0.0",
+  "description": "DevOps for Claude Code. Run commands, tail logs, deploy services on any server you can SSH to — Cloudflare, Tailscale, AWS, Hetzner, your laptop. Reuses your existing ~/.ssh/config.",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "claude-ops": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc --watch",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "claude",
+    "claude-code",
+    "mcp",
+    "model-context-protocol",
+    "devops",
+    "ssh",
+    "remote",
+    "ops",
+    "infrastructure",
+    "deploy"
+  ],
+  "author": "Adletic Agency <hello@adleticagency.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ferazfhansurie/claude-ops"
+  },
+  "homepage": "https://github.com/ferazfhansurie/claude-ops#readme",
+  "bugs": {
+    "url": "https://github.com/ferazfhansurie/claude-ops/issues"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.28.0",
+    "yaml": "^2.6.1",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.5",
+    "typescript": "^5.7.2"
+  }
+}
